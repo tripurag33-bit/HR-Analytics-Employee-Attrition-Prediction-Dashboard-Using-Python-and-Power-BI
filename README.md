@@ -1,0 +1,2 @@
+# HR-Analytics-Employee-Attrition-Prediction-Dashboard-Using-Python-and-Power-BI
+ This project focuses on analyzing Human Resource (HR) data to understand employee workforce trends, employee attrition, and organizational performance. It uses data analytics and machine learning techniques to identify factors that may influence employee turnover and support data-driven HR decisions.  Objectives  - Analyze employee demographics 
