@@ -1,0 +1,2 @@
+Load data
+df = pd.read_csv("HR_Employee_Attrition_Synthetic.csv") print("Dataset shape:", df.shape) print(df.head())
