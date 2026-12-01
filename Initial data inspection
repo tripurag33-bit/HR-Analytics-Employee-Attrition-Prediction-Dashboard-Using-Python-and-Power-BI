@@ -1,0 +1,2 @@
+Initial data inspection
+print(df.info()) print("\nMissing values:\n", df.isnull().sum()) print("\nDuplicate rows:", df.duplicated().sum()) print("\nSummary statistics:\n", df.describe(include="all"))
