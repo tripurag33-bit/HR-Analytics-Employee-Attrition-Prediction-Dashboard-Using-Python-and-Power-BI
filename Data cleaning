@@ -1,0 +1,2 @@
+Data cleaning
+df = df.drop_duplicates().copy() df.columns = df.columns.str.strip() df["Attrition"] = df["Attrition"].astype(str).str.strip().str.title() df = df[df["Attrition"].isin(["Yes", "No"])].copy()
