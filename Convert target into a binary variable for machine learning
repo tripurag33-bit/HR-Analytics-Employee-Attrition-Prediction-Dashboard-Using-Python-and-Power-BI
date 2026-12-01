@@ -1,0 +1,2 @@
+Convert target into a binary variable for machine learning
+y = (df["Attrition"] == "Yes").astype(int) X = df.drop(columns=["EmployeeID", "Attrition"], errors="ignore")
