@@ -1,0 +1,6 @@
+Exploratory Data Analysis (EDA)
+sns.set_theme(style="whitegrid")
+plt.figure(figsize=(6, 4)) sns.countplot(data=df, x="Attrition") plt.title("Employee Attrition Distribution") plt.tight_layout() plt.savefig("01_attrition_distribution.png", dpi=160) plt.show()
+plt.figure(figsize=(9, 5)) sns.countplot(data=df, x="Department", hue="Attrition") plt.title("Attrition by Department") plt.xticks(rotation=25) plt.tight_layout() plt.savefig("02_department_attrition.png", dpi=160) plt.show()
+plt.figure(figsize=(8, 5)) sns.histplot(data=df, x="Age", hue="Attrition", bins=15, kde=True, multiple="stack") plt.title("Age Distribution by Attrition") plt.tight_layout() plt.savefig("03_age_distribution.png", dpi=160) plt.show()
+plt.figure(figsize=(7, 5)) sns.boxplot(data=df, x="Attrition", y="MonthlyIncome") plt.title("Monthly Income by Attrition") plt.tight_layout() plt.savefig("04_income_attrition.png", dpi=160) plt.show()
