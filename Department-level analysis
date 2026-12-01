@@ -1,0 +1,2 @@
+department_summary = ( df.assign(Left=(df["Attrition"] == "Yes").astype(int)) .groupby("Department") .agg(Employees=("EmployeeID", "count"), Attrition=("Left", "sum")) ) department_summary["AttritionRate"] = ( department_summary["Attrition"] / department_summary["Employees"] ) print("\nDepartment summary:\n", department_summary)
+department_summary["AttritionRate"].sort_values().plot( kind="barh", figsize=(8, 5), title="Attrition Rate by Department" ) plt.xlabel("Attrition rate") plt.tight_layout() plt.savefig("05_department_attrition_rate.png", dpi=160) plt.show()
