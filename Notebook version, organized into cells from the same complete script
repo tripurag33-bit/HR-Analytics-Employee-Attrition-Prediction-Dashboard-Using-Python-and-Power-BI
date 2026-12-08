@@ -1,0 +1,1 @@
+lines = code.splitlines() cells = [ {"cell_type":"markdown","metadata":{},"source":["# HR Analytics & Employee Attrition Prediction\n","Complete educational workflow: cleaning, EDA, KPIs, Random Forest, evaluation.\n","Input file: HR_Employee_Attrition_Synthetic.csv."]} ]
