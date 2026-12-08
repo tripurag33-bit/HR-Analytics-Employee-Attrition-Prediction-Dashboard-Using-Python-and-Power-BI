@@ -22,3 +22,9 @@ Open the notebook with Jupyter for the step-by-step analysis.
 Python, Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn, Jupyter, Power BI.
 
 **Data note:** The included generator creates simulated data for learning. It is not real employee data. Do not use this model for actual hiring, promotion, termination, or other employment decisions.
+# Excel sheet dashboard link is below 👇 👇 ✅ 
+https://github.com/tripurag33-bit/HR-Analytics-Employee-Attrition-Prediction-Dashboard-Using-Python-and-Power-BI/blob/e7b9441d5faea372bce7055c2634cd7779df553b/HR_Analytics_Dashboard.xlsx
+# Hr analytics employee attrition prediction dashboard using python and power BI 
+https://github.com/tripurag33-bit/HR-Analytics-Employee-Attrition-Prediction-Dashboard-Using-Python-and-Power-BI/blob/e7b9441d5faea372bce7055c2634cd7779df553b/HR_Attrition_Dashboard.html
+# Hr attrition report 
+https://github.com/tripurag33-bit/HR-Analytics-Employee-Attrition-Prediction-Dashboard-Using-Python-and-Power-BI/blob/e7b9441d5faea372bce7055c2634cd7779df553b/HR_Attrition_Report.pdf
